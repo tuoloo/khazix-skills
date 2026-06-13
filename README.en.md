@@ -2,12 +2,12 @@
 
 [中文](./README.md) · **English**
 
-# 🧰 Khazix Skills
+# 🧰 Tuoloo Skills
 
-#### A few AI skills I actually use every day, open-sourced as-is
+#### My personal AI Skills repository, starting with a curated batch of useful open-source skills
 
 [![License](https://img.shields.io/badge/License-MIT-3B82F6?style=for-the-badge)](./LICENSE)
-[![Skills](https://img.shields.io/badge/Skills-6-10B981?style=for-the-badge)](#-skills)
+[![Skills](https://img.shields.io/badge/Skills-5-10B981?style=for-the-badge)](#-skills)
 [![AgentSkills](https://img.shields.io/badge/AgentSkills-Standard-8B5CF6?style=for-the-badge)](https://agentskills.io)
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-Skill-D97706?style=flat-square&logo=anthropic&logoColor=white)
@@ -17,9 +17,9 @@
 
 </div>
 
-Each one was running in my own projects long enough to prove it actually saves time before I bothered open-sourcing it. No hype — just a few useful things.
+This is my own Skills repository. The first batch comes from practical open-source Skills by [Khazix](https://github.com/KKKKhazix); over time, I will keep adapting, organizing, and adding Skills around my own workflow.
 
-Every skill here is a structured instruction set that agents load directly. Follows the [Agent Skills](https://agentskills.io) open standard. Works with Claude Code, Codex, OpenCode, and OpenClaw.
+Every skill here is a structured instruction set that agents load directly. Follows the [Agent Skills](https://agentskills.io) open standard. Works with Claude Code, Codex, OpenCode, and OpenClaw. The original Skills are from [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills), with the original copyright and MIT License retained.
 
 ---
 
@@ -40,7 +40,7 @@ Every skill here is a structured instruction set that agents load directly. Foll
 In any agent that supports Skills (Claude Code, Codex, OpenClaw…), just say:
 
 ```
-Install this skill: https://github.com/KKKKhazix/khazix-skills/tree/main/<skill-name>
+Install this skill: https://github.com/tuoloo/skills/tree/main/<skill-name>
 ```
 
 Replace `<skill-name>` with the one you want — e.g. `neat-freak`, `hv-analysis`, `khazix-writer`. The agent will clone it into the right directory for you.
@@ -244,9 +244,9 @@ You want "good general writing." This skill takes a position. It **refuses** cor
 
 ## 🌟 About
 
-I'm Khazix (数字生命卡兹克), founder of Virxact. I try to share fun, practical AI know-how — and may we always stay curious about the world.
+This is [tuoloo](https://github.com/tuoloo)'s personal AI Skills repository: a place to collect, adapt, and combine Skills I expect to keep using.
 
-These skills are what I personally use every day. If they help you, a ⭐ is appreciated. Questions or suggestions welcome in Issues / Discussions.
+The first batch is mainly adapted from [@KKKKhazix](https://github.com/KKKKhazix)'s open-source project [khazix-skills](https://github.com/KKKKhazix/khazix-skills). Thanks to the original author for sharing them; this repository will gradually become my own Skills collection.
 
 ---
 
@@ -254,6 +254,6 @@ These skills are what I personally use every day. If they help you, a ⭐ is app
 
 [MIT License](./LICENSE) · Free to use, modify, and redistribute
 
-Made by [@KKKKhazix](https://github.com/KKKKhazix)
+Maintained by [@tuoloo](https://github.com/tuoloo) · Original skills by [@KKKKhazix](https://github.com/KKKKhazix)
 
 </div>

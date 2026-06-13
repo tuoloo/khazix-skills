@@ -2,12 +2,12 @@
 
 **中文** · [English](./README.en.md)
 
-# 🧰 Khazix Skills
+# 🧰 Tuoloo Skills
 
-#### 我自己每天在用的一些 AI Skill，都开源在这里
+#### 我的个人 AI Skills 仓库，先收录一批好用的开源 Skill
 
 [![License](https://img.shields.io/badge/License-MIT-3B82F6?style=for-the-badge)](./LICENSE)
-[![Skills](https://img.shields.io/badge/Skills-6-10B981?style=for-the-badge)](#-skills)
+[![Skills](https://img.shields.io/badge/Skills-5-10B981?style=for-the-badge)](#-skills)
 [![AgentSkills](https://img.shields.io/badge/AgentSkills-Standard-8B5CF6?style=for-the-badge)](https://agentskills.io)
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-Skill-D97706?style=flat-square&logo=anthropic&logoColor=white)
@@ -17,9 +17,9 @@
 
 </div>
 
-都是在自己项目里跑通了一段时间，确实省事，才搬出来开源的。没什么花活，就是几个挺实用的东西。
+这是我自己的 Skill 仓库。第一批先放 [数字生命卡兹克](https://github.com/KKKKhazix) 开源的几个实用 Skill，后面会继续按自己的使用习惯整理、修改和新增。
 
-这里的每个 Skill 都是 Agent 能直接加载的结构化指令集，遵循 [Agent Skills](https://agentskills.io) 开放标准。Claude Code、Codex、OpenCode、OpenClaw 都能装。
+这里的每个 Skill 都是 Agent 能直接加载的结构化指令集，遵循 [Agent Skills](https://agentskills.io) 开放标准。Claude Code、Codex、OpenCode、OpenClaw 都能装。原始 Skill 来自 [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)，按 MIT License 保留原始版权和许可说明。
 
 ---
 
@@ -40,7 +40,7 @@
 在 Claude Code、Codex、OpenClaw 等支持 Skill 的 Agent 里，直接说：
 
 ```
-帮我安装这个 skill：https://github.com/KKKKhazix/khazix-skills/tree/main/<skill-name>
+帮我安装这个 skill：https://github.com/tuoloo/skills/tree/main/<skill-name>
 ```
 
 把 `<skill-name>` 换成你想装的那个，比如 `neat-freak`、`hv-analysis`、`khazix-writer`。Agent 会自己 clone 到对应目录，不用你操心路径。
@@ -242,9 +242,9 @@ sync up          # English
 
 ## 🌟 关于
 
-我是数字生命卡兹克，虚实传媒创始人，努力地分享一些有趣的 AI 干货，也愿我们永远对世界保持好奇。
+这是 [tuoloo](https://github.com/tuoloo) 的个人 AI Skills 仓库，用来沉淀自己会长期使用、修改和组合的 Skill。
 
-这些 skill 都是我自己每天在用的，开源出来如果对你有帮助，给个 ⭐ 就行。有问题或建议，欢迎在 Issues / Discussions 里说一声。
+当前第一批 Skill 主要整理自 [@KKKKhazix](https://github.com/KKKKhazix) 的开源项目 [khazix-skills](https://github.com/KKKKhazix/khazix-skills)。感谢原作者的分享；后续这里会逐步变成我自己的 Skill 集合。
 
 ---
 
@@ -252,6 +252,6 @@ sync up          # English
 
 [MIT License](./LICENSE) · 自由使用 / 修改 / 再分发
 
-Made by [@KKKKhazix](https://github.com/KKKKhazix)
+Maintained by [@tuoloo](https://github.com/tuoloo) · Original skills by [@KKKKhazix](https://github.com/KKKKhazix)
 
 </div>
