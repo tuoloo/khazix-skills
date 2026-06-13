@@ -4,7 +4,7 @@
 
 # 🧰 Tuoloo Skills
 
-#### My personal AI Skills repository, starting with a curated batch of useful open-source skills
+#### My personal AI Skills repository
 
 [![License](https://img.shields.io/badge/License-MIT-3B82F6?style=for-the-badge)](./LICENSE)
 [![Skills](https://img.shields.io/badge/Skills-5-10B981?style=for-the-badge)](#-skills)
@@ -17,21 +17,21 @@
 
 </div>
 
-This is my own Skills repository. The first batch comes from practical open-source Skills by [Khazix](https://github.com/KKKKhazix); over time, I will keep adapting, organizing, and adding Skills around my own workflow.
+This is my personal Skills repository for collecting, maintaining, and distributing AI Skills I use often.
 
-Every skill here is a structured instruction set that agents load directly. Follows the [Agent Skills](https://agentskills.io) open standard. Works with Claude Code, Codex, OpenCode, and OpenClaw. The original Skills are from [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills), with the original copyright and MIT License retained.
+Every skill here is a structured instruction set that agents load directly. Follows the [Agent Skills](https://agentskills.io) open standard. Works with Claude Code, Codex, OpenCode, and OpenClaw.
 
 ---
 
 ## 📋 Index
 
-| Name | One-liner | Article |
-|---|---|---|
-| 💽 [**storage-analyzer**](#-storage-analyzer) | One sentence to scan your whole Mac / Windows drive — three-tier cleanup plan, one-click trash from the browser | [Article (Chinese)](https://mp.weixin.qq.com/s/NyOMIlOD986OC4SI9vmxlA) |
-| 🔥 [**aihot**](#-aihot-ai-hot-news-query) | Lets your agent pull AI HOT's daily report and all AI news from aihot.virxact.com with one Chinese sentence — no API key | [aihot.virxact.com](https://aihot.virxact.com) |
-| 🧹 [**neat-freak**](#-neat-freak) | After a session, run `/neat` to reconcile your project docs, CLAUDE.md, and agent memory with the code | [Article (Chinese)](https://mp.weixin.qq.com/s/tg1wd-iN2gWHWhXdY0faeg) |
-| 🔭 [**hv-analysis**](#-hv-analysis-horizontal-vertical-analysis) | Drop a product/company/concept into it and get a 10k–30k word PDF research report | [Article (Chinese)](https://mp.weixin.qq.com/s/Y_uRMYBmdLWUPnz_ac7jWA) |
-| ✍️ [**khazix-writer**](#-khazix-writer) | Makes the agent write long-form Chinese articles in my personal voice | [Article (Chinese)](https://mp.weixin.qq.com/s/AtxGrii_K-nzkwUM9SNhEg) |
+| Name | One-liner |
+|---|---|
+| 💽 [**storage-analyzer**](#-storage-analyzer) | One sentence to scan your whole Mac / Windows drive: three-tier cleanup plan and one-click trash from the browser |
+| 🔥 [**aihot**](#-aihot-ai-hot-news-query) | Lets your agent pull AI HOT's daily report and all AI news from aihot.virxact.com with one Chinese sentence, no API key |
+| 🧹 [**neat-freak**](#-neat-freak) | After a session, run `/neat` to reconcile your project docs, CLAUDE.md, and agent memory with the code |
+| 🔭 [**hv-analysis**](#-hv-analysis-horizontal-vertical-analysis) | Drop a product/company/concept into it and get a 10k-30k word PDF research report |
+| ✍️ [**khazix-writer**](#-khazix-writer) | Makes the agent write Chinese long-form articles with an encoded voice and rhythm |
 
 ---
 
@@ -88,7 +88,7 @@ storage analysis
 帮我看看存储
 ```
 
-→ [SKILL.md](./storage-analyzer/SKILL.md) · [Article (Chinese)](https://mp.weixin.qq.com/s/NyOMIlOD986OC4SI9vmxlA)
+→ [SKILL.md](./storage-analyzer/SKILL.md)
 
 </td></tr>
 </table>
@@ -167,10 +167,7 @@ tidy up docs     # natural language
 
 **🌐 Cross-platform**: Claude Code · Codex · OpenCode · OpenClaw
 
-[![ClawHub](https://img.shields.io/badge/ClawHub-v1.0.1-EC4899?style=flat-square)](https://clawhub.ai)
-[![Tessl](https://img.shields.io/badge/Tessl-0.1.1-3B82F6?style=flat-square)](https://tessl.io/registry/khazix-skills/neat-freak)
-
-→ [SKILL.md](./neat-freak/SKILL.md) · [Article (Chinese)](https://mp.weixin.qq.com/s/tg1wd-iN2gWHWhXdY0faeg)
+→ [SKILL.md](./neat-freak/SKILL.md)
 
 </td></tr>
 </table>
@@ -199,10 +196,7 @@ The output is a **typeset PDF research report**, 10,000–30,000 words.
 - A simple definition lookup — overkill, just ask in regular chat
 - Writing a long-form article — that's [khazix-writer](#-khazix-writer)'s job
 
-[![ClawHub](https://img.shields.io/badge/ClawHub-v1.0.0-EC4899?style=flat-square)](https://clawhub.ai)
-[![Tessl](https://img.shields.io/badge/Tessl-published-3B82F6?style=flat-square)](https://tessl.io/registry/khazix-skills/hv-analysis)
-
-→ [SKILL.md](./hv-analysis/SKILL.md) · [Article (Chinese)](https://mp.weixin.qq.com/s/Y_uRMYBmdLWUPnz_ac7jWA)
+→ [SKILL.md](./hv-analysis/SKILL.md)
 
 </td></tr>
 </table>
@@ -214,13 +208,13 @@ The output is a **typeset PDF research report**, 10,000–30,000 words.
 
 > *"A knowledgeable normal person earnestly talking about something that moved them."*
 
-The writing skill behind my own Chinese long-form articles. Once installed, the agent writes in **my voice, my rhythm, with my list of banned phrases** baked in.
+An opinionated Chinese long-form writing skill. Once installed, the agent writes with an encoded voice, rhythm, and list of banned phrases baked in.
 
 > ⚠️ **Note for English readers**: This skill produces **Chinese** long-form articles (公众号 / WeChat-style). If your output language is English, this isn't for you. But you might find the methodology interesting as a reference for how to encode a personal voice into a skill.
 
 **Good for**
 
-You've read my Chinese articles, like the style, and want your AI to write in the same voice. Hand it a PDF, a transcript, or a news link — it'll turn it into a long-form piece.
+You want your AI to process source material through a clear Chinese long-form article style. Hand it a PDF, a transcript, or a news link and it will turn it into a long-form piece.
 
 **Not good for**
 
@@ -232,10 +226,7 @@ You want "good general writing." This skill takes a position. It **refuses** cor
 - A four-layer self-check system (structure, rhythm, content, language)
 - A curated style example library the AI can match against
 
-[![ClawHub](https://img.shields.io/badge/ClawHub-v1.0.0-EC4899?style=flat-square)](https://clawhub.ai)
-[![Tessl](https://img.shields.io/badge/Tessl-0.1.1-3B82F6?style=flat-square)](https://tessl.io/registry/khazix-skills/khazix-writer)
-
-→ [SKILL.md](./khazix-writer/SKILL.md) · [Article (Chinese)](https://mp.weixin.qq.com/s/AtxGrii_K-nzkwUM9SNhEg)
+→ [SKILL.md](./khazix-writer/SKILL.md)
 
 </td></tr>
 </table>
@@ -246,7 +237,7 @@ You want "good general writing." This skill takes a position. It **refuses** cor
 
 This is [tuoloo](https://github.com/tuoloo)'s personal AI Skills repository: a place to collect, adapt, and combine Skills I expect to keep using.
 
-The first batch is mainly adapted from [@KKKKhazix](https://github.com/KKKKhazix)'s open-source project [khazix-skills](https://github.com/KKKKhazix/khazix-skills). Thanks to the original author for sharing them; this repository will gradually become my own Skills collection.
+I will keep organizing useful Skills, usage notes, and install entry points here. Questions and suggestions are welcome in Issues / Discussions.
 
 ---
 
@@ -254,6 +245,6 @@ The first batch is mainly adapted from [@KKKKhazix](https://github.com/KKKKhazix
 
 [MIT License](./LICENSE) · Free to use, modify, and redistribute
 
-Maintained by [@tuoloo](https://github.com/tuoloo) · Original skills by [@KKKKhazix](https://github.com/KKKKhazix)
+Maintained by [@tuoloo](https://github.com/tuoloo)
 
 </div>

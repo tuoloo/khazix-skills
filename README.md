@@ -4,7 +4,7 @@
 
 # 🧰 Tuoloo Skills
 
-#### 我的个人 AI Skills 仓库，先收录一批好用的开源 Skill
+#### 我的个人 AI Skills 仓库
 
 [![License](https://img.shields.io/badge/License-MIT-3B82F6?style=for-the-badge)](./LICENSE)
 [![Skills](https://img.shields.io/badge/Skills-5-10B981?style=for-the-badge)](#-skills)
@@ -17,21 +17,21 @@
 
 </div>
 
-这是我自己的 Skill 仓库。第一批先放 [数字生命卡兹克](https://github.com/KKKKhazix) 开源的几个实用 Skill，后面会继续按自己的使用习惯整理、修改和新增。
+这是我的个人 Skill 仓库，用来沉淀、维护和分发常用的 AI Skill。
 
-这里的每个 Skill 都是 Agent 能直接加载的结构化指令集，遵循 [Agent Skills](https://agentskills.io) 开放标准。Claude Code、Codex、OpenCode、OpenClaw 都能装。原始 Skill 来自 [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)，按 MIT License 保留原始版权和许可说明。
+这里的每个 Skill 都是 Agent 能直接加载的结构化指令集，遵循 [Agent Skills](https://agentskills.io) 开放标准。Claude Code、Codex、OpenCode、OpenClaw 都能装。
 
 ---
 
 ## 📋 目录
 
-| 名字 | 一句话 | 讲解 |
-|---|---|---|
-| 💽 [**storage-analyzer（清理垃圾）**](#-storage-analyzer清理垃圾) | 一句话扫描 Mac / Windows 整机磁盘，三色分级给清理决策，网页上一键移废纸篓 | [公众号文章](https://mp.weixin.qq.com/s/NyOMIlOD986OC4SI9vmxlA) |
-| 🔥 [**aihot（AI HOT 资讯查询）**](#-aihotai-hot-资讯查询) | 让 Agent 用一句话拿到 aihot.virxact.com 每天的 AI HOT 日报和全部 AI 动态，无需 API Key | [aihot.virxact.com](https://aihot.virxact.com) |
-| 🧹 [**neat-freak（洁癖）**](#-neat-freak洁癖) | 干完活跑一下 `/neat`，自动把你这次改的东西跟项目文档、CLAUDE.md、Agent 记忆全部对齐 | [公众号文章](https://mp.weixin.qq.com/s/tg1wd-iN2gWHWhXdY0faeg) |
-| 🔭 [**hv-analysis（横纵分析法）**](#-hv-analysis横纵分析法) | 想搞懂一个产品/公司/概念是怎么回事，丢给它，给你一份万字 PDF 研究报告 | [公众号文章](https://mp.weixin.qq.com/s/Y_uRMYBmdLWUPnz_ac7jWA) |
-| ✍️ [**khazix-writer（卡兹克写作）**](#-khazix-writer卡兹克写作) | 装上之后，Agent 用我的口吻和节奏写公众号长文 | [公众号文章](https://mp.weixin.qq.com/s/AtxGrii_K-nzkwUM9SNhEg) |
+| 名字 | 一句话 |
+|---|---|
+| 💽 [**storage-analyzer（清理垃圾）**](#-storage-analyzer清理垃圾) | 一句话扫描 Mac / Windows 整机磁盘，三色分级给清理决策，网页上一键移废纸篓 |
+| 🔥 [**aihot（AI HOT 资讯查询）**](#-aihotai-hot-资讯查询) | 让 Agent 用一句话拿到 aihot.virxact.com 每天的 AI HOT 日报和全部 AI 动态，无需 API Key |
+| 🧹 [**neat-freak（洁癖）**](#-neat-freak洁癖) | 干完活跑一下 `/neat`，自动把你这次改的东西跟项目文档、CLAUDE.md、Agent 记忆全部对齐 |
+| 🔭 [**hv-analysis（横纵分析法）**](#-hv-analysis横纵分析法) | 想搞懂一个产品/公司/概念是怎么回事，丢给它，给你一份万字 PDF 研究报告 |
+| ✍️ [**khazix-writer（长文写作）**](#-khazix-writer长文写作) | 装上之后，Agent 按内置口吻和节奏写公众号长文 |
 
 ---
 
@@ -88,7 +88,7 @@ C 盘满了
 storage analysis
 ```
 
-→ [SKILL.md](./storage-analyzer/SKILL.md) · [公众号讲解](https://mp.weixin.qq.com/s/NyOMIlOD986OC4SI9vmxlA)
+→ [SKILL.md](./storage-analyzer/SKILL.md)
 
 </td></tr>
 </table>
@@ -167,10 +167,7 @@ sync up          # English
 
 **🌐 跨平台**：Claude Code · Codex · OpenCode · OpenClaw
 
-[![ClawHub](https://img.shields.io/badge/ClawHub-v1.0.1-EC4899?style=flat-square)](https://clawhub.ai)
-[![Tessl](https://img.shields.io/badge/Tessl-0.1.1-3B82F6?style=flat-square)](https://tessl.io/registry/khazix-skills/neat-freak)
-
-→ [SKILL.md](./neat-freak/SKILL.md) · [公众号讲解](https://mp.weixin.qq.com/s/tg1wd-iN2gWHWhXdY0faeg)
+→ [SKILL.md](./neat-freak/SKILL.md)
 
 </td></tr>
 </table>
@@ -199,10 +196,7 @@ sync up          # English
 - 单纯查个名词解释 — 那种问题用普通对话就行，杀鸡用牛刀
 - 写公众号文章 — 那个用下面的 khazix-writer
 
-[![ClawHub](https://img.shields.io/badge/ClawHub-v1.0.0-EC4899?style=flat-square)](https://clawhub.ai)
-[![Tessl](https://img.shields.io/badge/Tessl-published-3B82F6?style=flat-square)](https://tessl.io/registry/khazix-skills/hv-analysis)
-
-→ [SKILL.md](./hv-analysis/SKILL.md) · [公众号讲解](https://mp.weixin.qq.com/s/Y_uRMYBmdLWUPnz_ac7jWA)
+→ [SKILL.md](./hv-analysis/SKILL.md)
 
 </td></tr>
 </table>
@@ -210,15 +204,15 @@ sync up          # English
 <table>
 <tr><td>
 
-### ✍️ khazix-writer（卡兹克写作）
+### ✍️ khazix-writer（长文写作）
 
 > *"有见识的普通人在认真聊一件打动他的事。"*
 
-我自己写公众号的那套写作 skill。装上之后，Agent 写出来的东西就是我的口吻、我的节奏、我的禁忌词全在里面。
+一套公众号长文写作 skill。装上之后，Agent 会按内置口吻、节奏和禁忌词写长文。
 
 **适合**
 
-你看过我公众号「数字生命卡兹克」的文章，觉得风格还行，想让你的 AI 也照着这个调子写东西。比如丢一篇 PDF / 一段语音转文字 / 一个新闻链接，让它写成长文。
+你想让 AI 按一套明确的中文公众号长文风格处理素材。比如丢一篇 PDF / 一段语音转文字 / 一个新闻链接，让它写成长文。
 
 **不适合**
 
@@ -230,10 +224,7 @@ sync up          # English
 - 四层自检体系（结构、节奏、内容、文字）
 - 一套风格示例库（可以让 AI 直接对照）
 
-[![ClawHub](https://img.shields.io/badge/ClawHub-v1.0.0-EC4899?style=flat-square)](https://clawhub.ai)
-[![Tessl](https://img.shields.io/badge/Tessl-0.1.1-3B82F6?style=flat-square)](https://tessl.io/registry/khazix-skills/khazix-writer)
-
-→ [SKILL.md](./khazix-writer/SKILL.md) · [公众号讲解](https://mp.weixin.qq.com/s/AtxGrii_K-nzkwUM9SNhEg)
+→ [SKILL.md](./khazix-writer/SKILL.md)
 
 </td></tr>
 </table>
@@ -242,9 +233,9 @@ sync up          # English
 
 ## 🌟 关于
 
-这是 [tuoloo](https://github.com/tuoloo) 的个人 AI Skills 仓库，用来沉淀自己会长期使用、修改和组合的 Skill。
+这是 [tuoloo](https://github.com/tuoloo) 的个人 AI Skills 仓库，用来沉淀长期使用、修改和组合的 Skill。
 
-当前第一批 Skill 主要整理自 [@KKKKhazix](https://github.com/KKKKhazix) 的开源项目 [khazix-skills](https://github.com/KKKKhazix/khazix-skills)。感谢原作者的分享；后续这里会逐步变成我自己的 Skill 集合。
+这里会持续整理常用 Skill、使用说明和安装入口。有问题或建议，欢迎在 Issues / Discussions 里说一声。
 
 ---
 
@@ -252,6 +243,6 @@ sync up          # English
 
 [MIT License](./LICENSE) · 自由使用 / 修改 / 再分发
 
-Maintained by [@tuoloo](https://github.com/tuoloo) · Original skills by [@KKKKhazix](https://github.com/KKKKhazix)
+Maintained by [@tuoloo](https://github.com/tuoloo)
 
 </div>
